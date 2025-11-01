@@ -1,0 +1,51 @@
+DataSpark: Data Files Template
+==============================
+
+Place your CSV files in this folder with these exact names:
+
+1. customers.csv
+   Required columns:
+   - CustomerKey (unique ID)
+   - Gender
+   - Name
+   - City
+   - State
+   - Country
+   - Birthday (for age calculation)
+
+2. products.csv
+   Required columns:
+   - ProductKey (unique ID)
+   - Product_Name
+   - Category
+   - Unit_Cost_USD
+   - Unit_Price_USD
+
+3. sales.csv
+   Required columns:
+   - Order_Number
+   - Order_Date
+   - CustomerKey
+   - ProductKey
+   - Quantity
+   - Currency_Code
+
+4. stores.csv
+   Required columns:
+   - StoreKey (unique ID)
+   - Country
+   - State
+   - Square_Meters
+   - Open_Date
+
+5. exchange_rates.csv
+   Required columns:
+   - Date
+   - Currency
+   - Exchange_Rate
+
+Once you add these files, run:
+python scripts\simple_analysis.py
+
+For full analysis with database integration, run:
+python scripts\main_pipeline.py

@@ -1,0 +1,101 @@
+CustomerKey,Gender,Name,City,State,Country,Continent,Birthday
+1,Female,Customer_1,Tokyo,TX,Japan,Asia,1960-01-01 00:00:00.000000000
+2,Female,Customer_2,Paris,TX,Australia,Europe,1960-05-31 06:18:10.909090910
+3,Female,Customer_3,New York,FL,USA,Asia,1960-10-29 12:36:21.818181820
+4,Female,Customer_4,London,FL,Australia,North America,1961-03-29 18:54:32.727272728
+5,Female,Customer_5,Tokyo,FL,France,Oceania,1961-08-28 01:12:43.636363640
+6,Female,Customer_6,Sydney,FL,USA,Oceania,1962-01-26 07:30:54.545454552
+7,Female,Customer_7,London,TX,Australia,Europe,1962-06-26 13:49:05.454545456
+8,Female,Customer_8,Paris,NY,UK,Europe,1962-11-24 20:07:16.363636368
+9,Female,Customer_9,Sydney,CA,UK,Europe,1963-04-25 02:25:27.272727280
+10,Female,Customer_10,Sydney,CA,UK,Asia,1963-09-23 08:43:38.181818192
+11,Male,Customer_11,Paris,FL,USA,Asia,1964-02-21 15:01:49.090909104
+12,Male,Customer_12,Tokyo,CA,France,Oceania,1964-07-21 21:20:00.000000016
+13,Male,Customer_13,Sydney,FL,Japan,Asia,1964-12-20 03:38:10.909090912
+14,Male,Customer_14,Paris,CA,USA,Oceania,1965-05-20 09:56:21.818181824
+15,Female,Customer_15,Sydney,FL,France,Europe,1965-10-18 16:14:32.727272736
+16,Female,Customer_16,Paris,CA,Australia,Europe,1966-03-18 22:32:43.636363648
+17,Male,Customer_17,Tokyo,NY,Japan,Europe,1966-08-17 04:50:54.545454560
+18,Male,Customer_18,Paris,FL,USA,Asia,1967-01-15 11:09:05.454545472
+19,Male,Customer_19,London,CA,UK,Europe,1967-06-15 17:27:16.363636384
+20,Female,Customer_20,Paris,FL,UK,Oceania,1967-11-13 23:45:27.272727296
+21,Female,Customer_21,Tokyo,TX,France,Asia,1968-04-13 06:03:38.181818208
+22,Female,Customer_22,Tokyo,WA,USA,Europe,1968-09-11 12:21:49.090909120
+23,Female,Customer_23,New York,TX,UK,Europe,1969-02-09 18:40:00.000000032
+24,Male,Customer_24,London,WA,France,North America,1969-07-11 00:58:10.909090944
+25,Male,Customer_25,London,TX,UK,North America,1969-12-09 07:16:21.818181824
+26,Male,Customer_26,Tokyo,WA,Australia,Europe,1970-05-09 13:34:32.727272768
+27,Male,Customer_27,Sydney,TX,USA,Asia,1970-10-07 19:52:43.636363648
+28,Male,Customer_28,London,CA,Australia,Oceania,1971-03-08 02:10:54.545454592
+29,Female,Customer_29,London,CA,UK,North America,1971-08-06 08:29:05.454545472
+30,Male,Customer_30,New York,WA,France,Oceania,1972-01-04 14:47:16.363636416
+31,Male,Customer_31,Tokyo,TX,USA,Oceania,1972-06-03 21:05:27.272727296
+32,Female,Customer_32,New York,FL,UK,North America,1972-11-02 03:23:38.181818240
+33,Male,Customer_33,London,NY,France,North America,1973-04-02 09:41:49.090909120
+34,Male,Customer_34,London,TX,France,Asia,1973-08-31 16:00:00.000000000
+35,Female,Customer_35,Paris,NY,UK,North America,1974-01-29 22:18:10.909090944
+36,Female,Customer_36,New York,TX,Japan,Europe,1974-06-30 04:36:21.818181824
+37,Male,Customer_37,Paris,CA,UK,North America,1974-11-28 10:54:32.727272768
+38,Female,Customer_38,Tokyo,TX,France,North America,1975-04-28 17:12:43.636363648
+39,Male,Customer_39,New York,TX,Australia,Oceania,1975-09-26 23:30:54.545454592
+40,Male,Customer_40,London,CA,USA,North America,1976-02-25 05:49:05.454545472
+41,Male,Customer_41,London,NY,France,Oceania,1976-07-25 12:07:16.363636416
+42,Female,Customer_42,Sydney,WA,Japan,Europe,1976-12-23 18:25:27.272727296
+43,Male,Customer_43,Paris,TX,France,North America,1977-05-24 00:43:38.181818240
+44,Female,Customer_44,Sydney,NY,UK,Asia,1977-10-22 07:01:49.090909120
+45,Male,Customer_45,London,CA,UK,Asia,1978-03-22 13:20:00.000000064
+46,Male,Customer_46,London,CA,Australia,Asia,1978-08-20 19:38:10.909090944
+47,Male,Customer_47,London,NY,UK,Europe,1979-01-19 01:56:21.818181888
+48,Female,Customer_48,Tokyo,NY,USA,Europe,1979-06-19 08:14:32.727272832
+49,Male,Customer_49,Sydney,WA,USA,Oceania,1979-11-17 14:32:43.636363648
+50,Male,Customer_50,Paris,CA,Australia,Asia,1980-04-16 20:50:54.545454592
+51,Female,Customer_51,Sydney,FL,Japan,North America,1980-09-15 03:09:05.454545536
+52,Male,Customer_52,Tokyo,NY,UK,Europe,1981-02-13 09:27:16.363636352
+53,Female,Customer_53,Tokyo,CA,UK,North America,1981-07-14 15:45:27.272727296
+54,Male,Customer_54,Paris,NY,USA,Oceania,1981-12-12 22:03:38.181818240
+55,Female,Customer_55,Tokyo,NY,France,Oceania,1982-05-13 04:21:49.090909184
+56,Male,Customer_56,Tokyo,CA,Japan,Europe,1982-10-11 10:40:00.000000000
+57,Female,Customer_57,London,FL,France,Asia,1983-03-11 16:58:10.909090944
+58,Female,Customer_58,New York,CA,Australia,Oceania,1983-08-09 23:16:21.818181888
+59,Male,Customer_59,London,NY,USA,North America,1984-01-08 05:34:32.727272832
+60,Female,Customer_60,New York,TX,USA,Asia,1984-06-07 11:52:43.636363648
+61,Male,Customer_61,Paris,TX,France,Europe,1984-11-05 18:10:54.545454592
+62,Female,Customer_62,Paris,TX,France,North America,1985-04-06 00:29:05.454545536
+63,Male,Customer_63,New York,TX,Japan,Oceania,1985-09-04 06:47:16.363636480
+64,Female,Customer_64,Sydney,NY,Japan,Asia,1986-02-02 13:05:27.272727296
+65,Female,Customer_65,New York,FL,France,Oceania,1986-07-03 19:23:38.181818240
+66,Male,Customer_66,Sydney,CA,USA,Oceania,1986-12-02 01:41:49.090909184
+67,Female,Customer_67,Paris,NY,UK,Europe,1987-05-02 08:00:00.000000000
+68,Female,Customer_68,New York,WA,USA,Europe,1987-09-30 14:18:10.909090944
+69,Male,Customer_69,London,WA,UK,Oceania,1988-02-28 20:36:21.818181888
+70,Male,Customer_70,Paris,WA,UK,Asia,1988-07-29 02:54:32.727272832
+71,Male,Customer_71,London,TX,Australia,Europe,1988-12-27 09:12:43.636363648
+72,Female,Customer_72,Sydney,WA,France,North America,1989-05-27 15:30:54.545454592
+73,Male,Customer_73,New York,FL,Japan,Oceania,1989-10-25 21:49:05.454545536
+74,Male,Customer_74,Sydney,TX,USA,Europe,1990-03-26 04:07:16.363636480
+75,Female,Customer_75,London,WA,Japan,Europe,1990-08-24 10:25:27.272727296
+76,Male,Customer_76,London,NY,USA,North America,1991-01-22 16:43:38.181818240
+77,Female,Customer_77,New York,WA,France,Asia,1991-06-22 23:01:49.090909184
+78,Female,Customer_78,Sydney,CA,USA,Europe,1991-11-21 05:20:00.000000128
+79,Female,Customer_79,Sydney,WA,UK,Asia,1992-04-20 11:38:10.909090944
+80,Female,Customer_80,Paris,NY,Australia,North America,1992-09-18 17:56:21.818181888
+81,Female,Customer_81,Tokyo,WA,UK,Europe,1993-02-17 00:14:32.727272832
+82,Male,Customer_82,Sydney,NY,UK,Asia,1993-07-18 06:32:43.636363648
+83,Male,Customer_83,Sydney,NY,Japan,Asia,1993-12-16 12:50:54.545454592
+84,Female,Customer_84,New York,NY,Australia,North America,1994-05-16 19:09:05.454545536
+85,Male,Customer_85,New York,CA,UK,Europe,1994-10-15 01:27:16.363636480
+86,Male,Customer_86,New York,WA,France,Oceania,1995-03-15 07:45:27.272727296
+87,Female,Customer_87,Tokyo,WA,Japan,Asia,1995-08-13 14:03:38.181818240
+88,Female,Customer_88,Paris,FL,UK,Europe,1996-01-11 20:21:49.090909184
+89,Female,Customer_89,London,NY,Japan,Europe,1996-06-11 02:40:00.000000128
+90,Female,Customer_90,New York,CA,Japan,Oceania,1996-11-09 08:58:10.909091072
+91,Female,Customer_91,New York,NY,Australia,Europe,1997-04-09 15:16:21.818181888
+92,Male,Customer_92,Tokyo,NY,Japan,North America,1997-09-07 21:34:32.727272704
+93,Female,Customer_93,Paris,TX,UK,Asia,1998-02-06 03:52:43.636363776
+94,Male,Customer_94,Paris,TX,Japan,North America,1998-07-07 10:10:54.545454592
+95,Female,Customer_95,Paris,NY,USA,North America,1998-12-05 16:29:05.454545664
+96,Male,Customer_96,Paris,FL,UK,North America,1999-05-05 22:47:16.363636480
+97,Male,Customer_97,Tokyo,TX,France,Europe,1999-10-04 05:05:27.272727296
+98,Male,Customer_98,London,WA,USA,Asia,2000-03-03 11:23:38.181818368
+99,Male,Customer_99,New York,FL,Australia,Oceania,2000-08-01 17:41:49.090909184
+100,Female,Customer_100,Paris,FL,Australia,Asia,2000-12-31 00:00:00.000000000
